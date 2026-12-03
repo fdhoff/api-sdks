@@ -59,5 +59,7 @@ class Shop(ApiModel):
     transaction_sold_count: Optional[Annotated[int, Field(strict=True, ge=0)]] = None
     shipping_from_country_iso: Optional[StrictStr] = None
     shop_location_country_iso: Optional[StrictStr] = None
+    is_eea_trader_for_physical_listings: Optional[StrictBool] = None
+    is_eea_trader_for_digital_listings: Optional[StrictBool] = None
     review_count: Optional[StrictInt] = None
     review_average: Optional[float] = None

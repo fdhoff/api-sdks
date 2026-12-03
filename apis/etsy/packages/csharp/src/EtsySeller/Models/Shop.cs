@@ -145,6 +145,12 @@ public sealed class Shop : ApiModel
     [JsonPropertyName("shop_location_country_iso")]
     public string? ShopLocationCountryIso { get; set; }
 
+    [JsonPropertyName("is_eea_trader_for_physical_listings")]
+    public bool? IsEeaTraderForPhysicalListings { get; set; }
+
+    [JsonPropertyName("is_eea_trader_for_digital_listings")]
+    public bool? IsEeaTraderForDigitalListings { get; set; }
+
     [JsonPropertyName("review_count")]
     public long? ReviewCount { get; set; }
 

@@ -55,6 +55,8 @@ type Shop struct {
 	TransactionSoldCount           *int64                     `json:"transaction_sold_count,omitempty"`
 	ShippingFromCountryIso         *string                    `json:"shipping_from_country_iso,omitempty"`
 	ShopLocationCountryIso         *string                    `json:"shop_location_country_iso,omitempty"`
+	IsEeaTraderForPhysicalListings *bool                      `json:"is_eea_trader_for_physical_listings,omitempty"`
+	IsEeaTraderForDigitalListings  *bool                      `json:"is_eea_trader_for_digital_listings,omitempty"`
 	ReviewCount                    *int64                     `json:"review_count,omitempty"`
 	ReviewAverage                  *float32                   `json:"review_average,omitempty"`
 	Extra                          map[string]json.RawMessage `json:"-"`
