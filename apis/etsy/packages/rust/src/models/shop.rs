@@ -51,6 +51,8 @@ pub struct Shop {
     pub transaction_sold_count: Option<i64>,
     pub shipping_from_country_iso: Option<String>,
     pub shop_location_country_iso: Option<String>,
+    pub is_eea_trader_for_physical_listings: Option<bool>,
+    pub is_eea_trader_for_digital_listings: Option<bool>,
     pub review_count: Option<i64>,
     pub review_average: Option<f64>,
     pub extra: serde_json::Map<String, serde_json::Value>,
@@ -102,6 +104,8 @@ crate::runtime::tolerant_model!(Shop {
     transaction_sold_count: "transaction_sold_count",
     shipping_from_country_iso: "shipping_from_country_iso",
     shop_location_country_iso: "shop_location_country_iso",
+    is_eea_trader_for_physical_listings: "is_eea_trader_for_physical_listings",
+    is_eea_trader_for_digital_listings: "is_eea_trader_for_digital_listings",
     review_count: "review_count",
     review_average: "review_average",
 });

@@ -438,6 +438,8 @@ export interface Shop {
   transaction_sold_count?: number;
   shipping_from_country_iso?: string | null;
   shop_location_country_iso?: string | null;
+  is_eea_trader_for_physical_listings?: boolean | null;
+  is_eea_trader_for_digital_listings?: boolean | null;
   review_count?: number | null;
   review_average?: number | null;
 }
